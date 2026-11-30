@@ -6,7 +6,8 @@
 
 **Pergunta final do Challenge:** Como desenvolver um Gêmeo Digital de um ativo crítico rodoviário capaz de espelhar seu estado em tempo real, simular cenários de degradação e falha e gerar recomendações rastreáveis, integrando IoT, modelos analíticos e visualização?
 
-Ver PDF completo com todas as Frentes, figuras e Plano da Sprint 02 em `CMA - Challange 2026 Motiva.pdf`.
+Ver PDF completo com todas as Frentes, figuras e Plano da Sprint 02 em: 
+`CMA - Challange 2026 Motiva.pdf`.
 
 ## Motiva em números (Kickoff agosto 2026)
 
@@ -20,7 +21,8 @@ Ver PDF completo com todas as Frentes, figuras e Plano da Sprint 02 em `CMA - Ch
 | Nome | RM | Curso |
 |---|---|---|
 | Henrique Floriano Alcantara | 575651 | Ciência da Computação |
-| Nicolas França | 575343 | Ciência da Computação |
+| Nicolas Klai de França | 575343 | Ciência da Computação |
+| Yago Souza Araujo | 575200 | Ciência da Computação |
 | Katia Regina Bispo | 576044 | Ciência da Computação |
 
 ## Entrega da Sprint 1
