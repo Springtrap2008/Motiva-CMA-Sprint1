@@ -34,7 +34,6 @@ Ver PDF completo com todas as Frentes, figuras e Plano da Sprint 02 em `CMA_Spri
 Todas verificadas em 30/11/2026.
 
 [1] FIAP / MOTIVA. Apresentação Kickoff Motiva 1CCON Agosto 2026:
-
 [CMA - Sprint1.pdf](https://github.com/Springtrap2008/Motiva-CMA-Sprint1/blob/main/CMA%20-%20Sprint1.pdf) 
 
 [2] MOTIVA. Motiva Group - Structure. Disponível em: https://www.motiva.com.br/en/motiva/structure/ .
