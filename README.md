@@ -22,6 +22,7 @@ Ver PDF completo com todas as Frentes, figuras e Plano da Sprint 02 em `CMA_Spri
 | Henrique Floriano Alcantara | 575651 | Ciência da Computação |
 | Nicolas França | 575343 | Ciência da Computação |
 | Katia Regina Bispo | 576044 | Ciência da Computação |
+| Yago Souza Araujo  | 575200 | Ciência da Computação |
 
 ## Entrega da Sprint 1
 
