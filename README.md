@@ -36,22 +36,21 @@ Todas verificadas em 30/11/2026.
 [1] FIAP / MOTIVA. Apresentação Kickoff Motiva 1CCON Agosto 2026:
 
 [CMA - Sprint1.pdf](https://github.com/Springtrap2008/Motiva-CMA-Sprint1/blob/main/CMA%20-%20Sprint1.pdf) 
-Acesso em: 30/11/2026.
 
-[2] MOTIVA. Motiva Group - Structure. Disponível em: https://www.motiva.com.br/en/motiva/structure/ . Acesso em: 30/11/2026.
+[2] MOTIVA. Motiva Group - Structure. Disponível em: https://www.motiva.com.br/en/motiva/structure/ .
 
-[3] IMPLY. Eixo SP Highway Concessionaire modernizes with Imply VMS. Disponível em: https://imply.com/engb/concessionaria-de-rodovias-eixo-sp-increases-the-offer-of-technology-through-vms-imply/ . Acesso em: 30/11/2026.
+[3] IMPLY. Eixo SP Highway Concessionaire modernizes with Imply VMS. Disponível em: https://imply.com/engb/concessionaria-de-rodovias-eixo-sp-increases-the-offer-of-technology-through-vms-imply/ .
 
-[4] ISO. ISO 55000:2024 - Asset management — Vocabulary, overview and principles. Disponível em: https://www.iso.org/standard/83053.html . Acesso em: 30/11/2026.
+[4] ISO. ISO 55000:2024 - Asset management — Vocabulary, overview and principles. Disponível em: https://www.iso.org/standard/83053.html .
 
-[5] ISO. ISO 13374-1:2003 - Condition monitoring and diagnostics of machines — Data processing, communication and presentation — Part 1: General guidelines. Disponível em: https://www.iso.org/standard/21832.html . Acesso em: 30/11/2026.
+[5] ISO. ISO 13374-1:2003 - Condition monitoring and diagnostics of machines — Data processing, communication and presentation — Part 1: General guidelines. Disponível em: https://www.iso.org/standard/21832.html .
 
-[6] ABNT. ABNT NBR 5462:1994 - Confiabilidade e mantenabilidade - Terminologia. Ficha catalogada em: https://www.dinmedia.de/en/standard/abnt-nbr-5462/180706403 . Acesso em: 30/11/2026.
+[6] ABNT. ABNT NBR 5462:1994 - Confiabilidade e mantenabilidade - Terminologia. Ficha catalogada em: https://www.dinmedia.de/en/standard/abnt-nbr-5462/180706403 .
 
-[7] FHWA. Intelligent Transportation Systems (ITS). Disponível em: https://www.fhwa.dot.gov/ENVIRONMENT/air_quality/cmaq/reference/fhwa_cmaq-intelligent-transportation-systems-brochure.pdf . Acesso em: 30/11/2026.
+[7] FHWA. Intelligent Transportation Systems (ITS). Disponível em: https://www.fhwa.dot.gov/ENVIRONMENT/air_quality/cmaq/reference/fhwa_cmaq-intelligent-transportation-systems-brochure.pdf .
 
-[8] ISO. ISO 23247 - Digital twin framework for manufacturing. Ver também: ISA. Digital Twin and Simulation: Replicating Industrial Systems. Disponível em: https://www.isa.org/intech-home/2022/august-2022/features/digital-twin-and-simulation-replicating-industrial . Acesso em: 30/11/2026.
+[8] ISO. ISO 23247 - Digital twin framework for manufacturing. Ver também: ISA. Digital Twin and Simulation: Replicating Industrial Systems. Disponível em: https://www.isa.org/intech-home/2022/august-2022/features/digital-twin-and-simulation-replicating-industrial .
 
-[9] ESRI. What is GIS? Geographic Information System Mapping Technology. Disponível em: https://www.esri.com/en-us/what-is-gis/overview . Acesso em: 30/11/2026.
+[9] ESRI. What is GIS? Geographic Information System Mapping Technology. Disponível em: https://www.esri.com/en-us/what-is-gis/overview .
 
 [10] VAISALA. Road Weather Station RWS200. Disponível em: https://www.vaisala.com/en/products/weather-environmental-sensors/rws200-road-runway-weather-station-roads . Acesso em: 30/11/2026.
