@@ -6,7 +6,7 @@
 
 **Pergunta final do Challenge:** Como desenvolver um Gêmeo Digital de um ativo crítico rodoviário capaz de espelhar seu estado em tempo real, simular cenários de degradação e falha e gerar recomendações rastreáveis, integrando IoT, modelos analíticos e visualização?
 
-Ver PDF completo com todas as Frentes, figuras e Plano da Sprint 02 em `CMA_Sprint1_FINAL_com_Kickoff_e_Fontes.pdf`.
+Ver PDF completo com todas as Frentes, figuras e Plano da Sprint 02 em `CMA - Challange 2026 Motiva.pdf`.
 
 ## Motiva em números (Kickoff agosto 2026)
 
