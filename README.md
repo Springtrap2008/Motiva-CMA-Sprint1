@@ -194,7 +194,7 @@ Todos os números abaixo são simulados, para testar as regras.
 
 **CFTV-014 piorando aos poucos**
 
-[Tendência CFTV-014](tendência.jpg)
+[Tendência CFTV-014](tendências.jpg)
 
 *Figura 1: CFTV-014 em degradação progressiva. Perda de pacotes sobe de 0,4% para 9,3% em 5 semanas, enquanto o SNR cai de 32 para 17 dB. A linha tracejada marca o limiar de atenção do SNR, 22 dB.*
 
