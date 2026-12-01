@@ -85,8 +85,6 @@ Neste documento, os nomes seguem o texto oficial do Challenge e do kickoff: CFTV
 
 ## Equipe
 
-**Nome da equipe:** [a definir pelo grupo]
-
 | Nome | RM | Curso |
 |---|---|---|
 | Henrique Floriano Alcantara | 575651 | Ciência da Computação |
@@ -196,7 +194,7 @@ Todos os números abaixo são simulados, para testar as regras.
 
 **CFTV-014 piorando aos poucos**
 
-[Tendência CFTV-014](docs/tendencia.png)
+[Tendência CFTV-014](tendencia.png)
 
 *Figura 1: CFTV-014 em degradação progressiva. Perda de pacotes sobe de 0,4% para 9,3% em 5 semanas, enquanto o SNR cai de 32 para 17 dB. A linha tracejada marca o limiar de atenção do SNR, 22 dB.*
 
@@ -245,7 +243,7 @@ Buscar por ID leva direto ao registro, sem varrer tudo. Buscar por trecho usa a 
 
 ### 2.4 Como o computador decide a condição
 
-[Fluxograma](docs/fluxograma.png)
+[Fluxograma](fluxograma.png)
 
 *Figura 2: Fluxograma de classificação. Duas perguntas definem a condição. Depois, tendência e risco definem a prioridade.*
 
@@ -319,7 +317,7 @@ O histórico só cresce, nunca apaga o passado. Se houve erro, registra-se um no
 
 ### 3.1 Arquitetura: 7 camadas, do campo ao painel
 
-[Arquitetura](docs/arquitetura.png)
+[Arquitetura](arquitetura.png)
 
 *Figura 3: Arquitetura do CMA. O dado nasce no campo, passa por ingestão e base, vira indicador, vira diagnóstico, vira prioridade e aparece no painel. É a base para o Gêmeo Digital.*
 
@@ -364,7 +362,7 @@ Um equipamento pode estar OPERANDO e ser muito importante. OPERANDO com criticid
 - **Passo 3 - Probabilidade P:** 3 Alta se INDISPONIVEL ou DEGRADADO + Agravando + 3 ou mais eventos ALTA em 30 dias. 2 Média se DEGRADADO nos demais casos. 1 Baixa se OPERANDO.
 - **Passo 4 - Risco R = P x I:** I é a criticidade (1 a 5). Resultado de 1 a 15.
 
-[Matriz de risco](docs/matriz.png)
+[Matriz de risco](matriz.png)
 
 *Figura 4: Matriz de risco. P cresce para cima, I cresce para a direita. O desempate é pelo maior I.*
 
@@ -414,7 +412,7 @@ A ficha mostra dado, limiar, regra e ação. A conta pode ser refeita a partir d
 
 ### 3.5 Painel operacional
 
-[Painel](docs/painel.png)
+[Painel](painel.png)
 
 *Figura 5: Painel operacional proposto. Mapa, ranking, ficha, comparação de saúde e fila de atendimento.*
 
@@ -520,5 +518,3 @@ Todas as fontes abaixo foram verificadas em 30/11/2026.
 [10] VAISALA. Road Weather Station RWS200. Disponível em: https://www.vaisala.com/en/products/weather-environmental-sensors/rws200-road-runway-weather-station-roads . Acesso em: 30/11/2026. Exemplo de estação meteorológica rodoviária (RWIS) com sensores de estado da pista, usado como referência para o SCA.
 
 ---
-
-Entrega da Sprint 1: este README + Apresentação. Plano da Sprint 02 incluído na Seção 4, conforme o kickoff.
