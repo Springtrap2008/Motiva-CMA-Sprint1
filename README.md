@@ -27,7 +27,7 @@ Ver PDF completo com todas as Frentes, figuras e Plano da Sprint 02 em `CMA_Spri
 ## Entrega da Sprint 1
 
 - Este README + Apresentação
-- Plano para a Sprint 02 na Seção 4 do PDF (MVP do Gêmeo Digital)
+- Plano para a Sprint 02 na Seção 4 do PDF 
 
 ## Referências
 
