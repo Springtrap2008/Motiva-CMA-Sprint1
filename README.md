@@ -317,7 +317,7 @@ O histórico só cresce, nunca apaga o passado. Se houve erro, registra-se um no
 
 ### 3.1 Arquitetura: 7 camadas, do campo ao painel
 
-[Arquitetura](arquitetura.png)
+[Arquitetura](arquitetura.jpg)
 
 *Figura 3: Arquitetura do CMA. O dado nasce no campo, passa por ingestão e base, vira indicador, vira diagnóstico, vira prioridade e aparece no painel. É a base para o Gêmeo Digital.*
 
@@ -362,7 +362,7 @@ Um equipamento pode estar OPERANDO e ser muito importante. OPERANDO com criticid
 - **Passo 3 - Probabilidade P:** 3 Alta se INDISPONIVEL ou DEGRADADO + Agravando + 3 ou mais eventos ALTA em 30 dias. 2 Média se DEGRADADO nos demais casos. 1 Baixa se OPERANDO.
 - **Passo 4 - Risco R = P x I:** I é a criticidade (1 a 5). Resultado de 1 a 15.
 
-[Matriz de risco](matriz.png)
+[Matriz de risco](matriz.jpg)
 
 *Figura 4: Matriz de risco. P cresce para cima, I cresce para a direita. O desempate é pelo maior I.*
 
@@ -412,7 +412,7 @@ A ficha mostra dado, limiar, regra e ação. A conta pode ser refeita a partir d
 
 ### 3.5 Painel operacional
 
-[Painel](painel.png)
+[Painel](painel.jpg)
 
 *Figura 5: Painel operacional proposto. Mapa, ranking, ficha, comparação de saúde e fila de atendimento.*
 
