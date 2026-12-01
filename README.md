@@ -194,7 +194,7 @@ Todos os números abaixo são simulados, para testar as regras.
 
 **CFTV-014 piorando aos poucos**
 
-[Tendência CFTV-014](tendencia.png)
+[Tendência CFTV-014](tendencia.jpg)
 
 *Figura 1: CFTV-014 em degradação progressiva. Perda de pacotes sobe de 0,4% para 9,3% em 5 semanas, enquanto o SNR cai de 32 para 17 dB. A linha tracejada marca o limiar de atenção do SNR, 22 dB.*
 
@@ -317,7 +317,7 @@ O histórico só cresce, nunca apaga o passado. Se houve erro, registra-se um no
 
 ### 3.1 Arquitetura: 7 camadas, do campo ao painel
 
-[Arquitetura](arquitetura.jpg)
+[Arquitetura](arquitetura.png)
 
 *Figura 3: Arquitetura do CMA. O dado nasce no campo, passa por ingestão e base, vira indicador, vira diagnóstico, vira prioridade e aparece no painel. É a base para o Gêmeo Digital.*
 
