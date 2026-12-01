@@ -1,6 +1,6 @@
 # CMA — Centro Inteligente de Monitoramento de Ativos Rodoviários
 
-** 2026 | Motiva + FIAP | Sprint 1 — Base para o Gêmeo Digital**
+**Challenge 2026 | Motiva + FIAP | Sprint 1 — Base para o Gêmeo Digital**
 
 **Pergunta central da Sprint 1:** Como transformar dados de condição de ativos rodoviários em decisões de manutenção preditiva, rastreáveis e orientadas por risco, por meio de um CMA?
 
