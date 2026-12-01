@@ -35,14 +35,14 @@ A Motiva é uma das maiores empresas de infraestrutura de mobilidade do Brasil. 
 
 | Indicador | Valor |
 |---|---|
-| Concessionárias | 12 |
-| Rodovias operadas | 4.800 km (kickoff). No site oficial, a Motiva informa 4.698 km de rodovias pedagiadas |
-| Veículos por mês | 37,5 milhões |
-| Colaboradores | 2.400 |
-| Prestadores de serviço | 6.000 |
-| Exemplo: Eixo SP | 1.273 km, 12 rodovias, 62 municípios, 7 milhões de veículos por mês, 3 CCOs |
+| Concessionárias de rodovias | 13 concessionárias (presentes em 7 estados e 263 cidades) |
+| Rodovias operadas | +5.000 km de extensão (no site institucional consta 4.698 km de rodovias pedagiadas) |
+| Tráfego diário | ~2 milhões de veículos/dia em trechos pedagiados (1/3 da frota nacional de leves e 50% dos comerciais) |
+| Ativos no grupo | 37 ativos em 13 estados |
+| Colaboradores | +16.000 colaboradores |
+| Exemplo de malha: Eixo SP | 1.273 km, 12 rodovias, 62 municípios, 7 milhões de veículos por mês, 3 CCOs |
 
-A operação usa câmeras, painéis de mensagens, sistemas de análise de tráfego, estações meteorológicas, dispositivos de emergência, sensores de pista e Centros de Controle Operacional (CCOs). Esses equipamentos geram alarmes, registros de funcionamento e históricos de manutenção, que trafegam por rede IP e rede de fibra.
+A operação utiliza câmeras, painéis de mensagens, sistemas de análise de tráfego, estações meteorológicas, dispositivos de emergência, sensores de pista (como pesagem em movimento HS-WIM), pórticos Free Flow e Centros de Controle Operacional (CCOs). Esses equipamentos geram alarmes, registros de funcionamento e históricos de manutenção, que trafegam por rede IP e rede de fibra.
 
 O problema é que esses dados ficam espalhados em sistemas e planilhas. Fica difícil saber o que está piorando e o que deve ser atendido primeiro. Um equipamento pode ter muitos alarmes sem ser urgente. Outro, com poucos alarmes, pode estar degradando e comprometer uma operação crítica.
 
@@ -194,7 +194,7 @@ Todos os números abaixo são simulados, para testar as regras.
 
 **CFTV-014 piorando aos poucos**
 
-[Tendência CFTV-014](assets/tendencias.jpg)
+![Tendência CFTV-014](assets/tendencias.jpg)
 
 *Figura 1: CFTV-014 em degradação progressiva. Perda de pacotes sobe de 0,4% para 9,3% em 5 semanas, enquanto o SNR cai de 32 para 17 dB. A linha tracejada marca o limiar de atenção do SNR, 22 dB.*
 
@@ -243,7 +243,7 @@ Buscar por ID leva direto ao registro, sem varrer tudo. Buscar por trecho usa a 
 
 ### 2.4 Como o computador decide a condição
 
-[Fluxograma](assets/fluxograma.png)
+![Fluxograma](assets/fluxograma.png)
 
 *Figura 2: Fluxograma de classificação. Duas perguntas definem a condição. Depois, tendência e risco definem a prioridade.*
 
@@ -317,19 +317,19 @@ O histórico só cresce, nunca apaga o passado. Se houve erro, registra-se um no
 
 ### 3.1 Arquitetura: 7 camadas, do campo ao painel
 
-[Arquitetura](assets/arquitetura.png)
+![Arquitetura](assets/arquitetura.png)
 
 *Figura 3: Arquitetura do CMA. O dado nasce no campo, passa por ingestão e base, vira indicador, vira diagnóstico, vira prioridade e aparece no painel. É a base para o Gêmeo Digital.*
 
 | # | Camada | Faz o que | Não faz |
 |---|---|---|---|
-| 1 | Aquisição | Coleta telemetria e eventos via IoT e rede IP / fibra | Não decide nada |
-| 2 | Ingestão | Valida e enfileira | Não calcula indicador |
-| 3 | Base de dados | Guarda cadastro, eventos, telemetria, OS | Não aplica regra |
-| 4 | Análise | Calcula disponibilidade, MTBF, MTTR | Não classifica condição |
-| 5 | Diagnóstico | Classifica condição e tendência | Não define prioridade |
-| 6 | Priorização | Calcula risco e recomenda ação | Não executa a ação |
-| 7 | Apresentação | Mostra e justifica no painel, mapa GIS e alertas no CCO | Não altera dado de campo |
+| 1 | Campo | Coleta telemetria e eventos nos ativos (CFTV, PMV, SCA, SAT, Callbox) | Não decide nada |
+| 2 | Aquisição | Captura telemetria e eventos a cada 5 minutos via IoT e rede IP / fibra | Não calcula indicador |
+| 3 | Ingestão | Enfileira, valida formato e organiza registros recebidos | Não aplica regra |
+| 4 | Base de dados | Guarda cadastro, eventos, telemetria e OS de forma imutável | Não classifica condição |
+| 5 | Análise | Calcula disponibilidade, MTBF e MTTR | Não define prioridade |
+| 6 | Diagnóstico | Classifica condição operacional e tendência de evolução | Não executa a ação |
+| 7 | Priorização e Painel | Calcula risco ($R = P \times I$), ordena ranking, exibe mapa GIS, ficha e alertas no CCO | Não altera dado de campo |
 
 Transversais: autenticação e perfis, trilha de auditoria, configuração versionada dos limiares, monitoramento da própria plataforma, APIs para integração com o Gêmeo Digital.
 
@@ -362,7 +362,7 @@ Um equipamento pode estar OPERANDO e ser muito importante. OPERANDO com criticid
 - **Passo 3 - Probabilidade P:** 3 Alta se INDISPONIVEL ou DEGRADADO + Agravando + 3 ou mais eventos ALTA em 30 dias. 2 Média se DEGRADADO nos demais casos. 1 Baixa se OPERANDO.
 - **Passo 4 - Risco R = P x I:** I é a criticidade (1 a 5). Resultado de 1 a 15.
 
-[Matriz de risco](assets/matriz.jpg)
+![Matriz de risco](assets/matriz.jpg)
 
 *Figura 4: Matriz de risco. P cresce para cima, I cresce para a direita. O desempate é pelo maior I.*
 
@@ -412,7 +412,7 @@ A ficha mostra dado, limiar, regra e ação. A conta pode ser refeita a partir d
 
 ### 3.5 Painel operacional
 
-[Painel](assets/painel.jpg)
+![Painel](assets/painel.jpg)
 
 *Figura 5: Painel operacional proposto. Mapa, ranking, ficha, comparação de saúde e fila de atendimento.*
 
